@@ -1,0 +1,4 @@
+kevin-linux-bub-server.duckdns.org {
+	reverse_proxy vaultwarden:80
+	tls kelubbers@gmail.com
+}
